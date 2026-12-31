@@ -1,0 +1,35 @@
+<svg width="850" height="36" viewBox="0 0 850 36" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .blink {
+        animation: pulseDot 1.8s ease-in-out infinite;
+      }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.25; }
+      }
+    </style>
+  </defs>
+
+  
+  <rect x="1" y="1" width="848" height="34" rx="6" fill="#0d1117" stroke="#1e293b" stroke-width="1.5" />
+  
+  <path d="M 1 10 L 1 6 Q 1 1 6 1 L 14 1" fill="none" stroke="#38bdf8" stroke-width="1.8" />
+  <path d="M 836 1 L 844 1 Q 849 1 849 6 L 849 10" fill="none" stroke="#a855f7" stroke-width="1.8" />
+  <path d="M 1 26 L 1 30 Q 1 35 6 35 L 14 35" fill="none" stroke="#38bdf8" stroke-width="1.8" />
+  <path d="M 836 35 L 844 35 Q 849 35 849 30 L 849 26" fill="none" stroke="#a855f7" stroke-width="1.8" />
+
+  
+  <circle cx="24" cy="18" r="4" fill="#22c55e" class="blink" />
+  <circle cx="24" cy="18" r="7" fill="#22c55e" opacity="0.2" class="blink" />
+
+  
+  <text x="38" y="22" font-family="monospace" font-size="11.5" font-weight="bold" fill="#22c55e">ONLINE</text>
+  <text x="95" y="22" font-family="monospace" font-size="11.5" fill="#475569">|</text>
+  <text x="110" y="22" font-family="monospace" font-size="11.5" fill="#cbd5e1">LOC: DÜZCE, TR</text>
+  <text x="225" y="22" font-family="monospace" font-size="11.5" fill="#475569">|</text>
+  <text x="240" y="22" font-family="monospace" font-size="11.5" fill="#38bdf8">FOCUS: DATA SCIENCE · AI · ML</text>
+  <text x="465" y="22" font-family="monospace" font-size="11.5" fill="#475569">|</text>
+  <text x="480" y="22" font-family="monospace" font-size="11.5" fill="#a855f7">STATUS: OPEN TO COLLAB</text>
+  <text x="832" y="22" text-anchor="end" font-family="monospace" font-size="11" fill="#64748b">LAB v2.0</text>
+</svg>
