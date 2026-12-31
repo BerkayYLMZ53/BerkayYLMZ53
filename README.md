@@ -75,11 +75,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=BerkayYLMZ53&theme=tokyonight&no-frame=true&no-bg=true&margin-w=12&column=7" alt="GitHub Trophies" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=BerkayYLMZ53&bg_color=0d1117&color=38bdf8&line=38bdf8&point=ffffff&area=true&hide_border=true" alt="Activity Graph" width="100%" />
+  <img src="./assets/analytics.svg" alt="Local GitHub Analytics" width="100%" />
 </p>
 
 <p align="center"><img src="./assets/neon-divider.svg" width="100%" alt="divider" /></p>
