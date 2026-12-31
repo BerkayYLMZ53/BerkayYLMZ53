@@ -51,12 +51,10 @@
 ---
 
 <p align="center">
-  <img src="./assets/mario.svg" alt="Super Mario Pixel Animation" width="100%" />
+  <img src="./assets/mario.svg?v=2" alt="Super Mario Pixel Animation" width="100%" />
 </p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=BerkayYLMZ53&label=Profile%20Views&color=38bdf8&style=flat-square" alt="Profile Views" />
 </p>
-<p align="center">
-  <img src="./assets/mario.svg?v=2" alt="Super Mario Pixel Animation" width="100%" />
-</p>
+
