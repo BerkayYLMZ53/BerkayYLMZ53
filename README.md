@@ -1,4 +1,6 @@
-## Hi there 👋
+<p align="center">
+  <img src="./assets/desk.svg" alt="Lo-Fi Data Lab" width="100%" />
+</p>
 
 <!--
 **BerkayYLMZ53/BerkayYLMZ53** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
