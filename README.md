@@ -1,5 +1,6 @@
 <p align="center">
   <img src="./assets/desk.svg" alt="Lo-Fi Data Lab" width="100%" />
+  <img src="./assets/status-bar.svg" alt="System Status Bar" width="100%" />
 </p>
 
 <h3 align="center">Hi, I'm Berkay Yılmaz 👋</h3>
@@ -52,7 +53,9 @@
   <img src="https://skillicons.dev/icons?i=python,tensorflow,sklearn,cs,html,css,js,mysql,git,github,vscode,pycharm&theme=dark" alt="Tech Stack" />
 </p>
 
-<p align="center"><img src="./assets/neon-divider.svg" width="100%" alt="divider" /></p>
+<p align="center">
+  <img src="./assets/neural-flow.svg" alt="Neural Network Flow" width="100%" />
+</p>
 
 ### 📌 Featured Projects
 
