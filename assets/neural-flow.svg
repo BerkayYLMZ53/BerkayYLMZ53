@@ -1,0 +1,54 @@
+<svg width="850" height="54" viewBox="0 0 850 54" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .flow-1 {
+        stroke-dasharray: 12 90;
+        animation: dataFlow 2.8s linear infinite;
+      }
+      .flow-2 {
+        stroke-dasharray: 10 110;
+        animation: dataFlow 3.4s linear infinite reverse;
+      }
+      .node-glow {
+        animation: nodePulse 2.4s ease-in-out infinite;
+      }
+      @keyframes dataFlow {
+        from { stroke-dashoffset: 204; }
+        to { stroke-dashoffset: 0; }
+      }
+      @keyframes nodePulse {
+        0%, 100% { opacity: 0.55; }
+        50% { opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <rect width="850" height="54" rx="6" fill="#0d1117" />
+
+  
+  <g stroke="#1e293b" stroke-width="1.5" fill="none">
+    <path d="M 40 27 L 160 14 L 300 27 L 425 14 L 550 27 L 690 14 L 810 27" />
+    <path d="M 40 27 L 160 40 L 300 27 L 425 40 L 550 27 L 690 40 L 810 27" />
+    <line x1="160" y1="14" x2="160" y2="40" />
+    <line x1="425" y1="14" x2="425" y2="40" />
+    <line x1="690" y1="14" x2="690" y2="40" />
+  </g>
+
+  
+  <path d="M 40 27 L 160 14 L 300 27 L 425 14 L 550 27 L 690 14 L 810 27" fill="none" stroke="#38bdf8" stroke-width="2" class="flow-1" />
+  <path d="M 40 27 L 160 40 L 300 27 L 425 40 L 550 27 L 690 40 L 810 27" fill="none" stroke="#a855f7" stroke-width="2" class="flow-2" />
+
+  
+  <g class="node-glow">
+    <circle cx="40" cy="27" r="4" fill="#38bdf8" />
+    <circle cx="160" cy="14" r="3.5" fill="#38bdf8" />
+    <circle cx="160" cy="40" r="3.5" fill="#a855f7" />
+    <circle cx="300" cy="27" r="4.5" fill="#e2e8f0" stroke="#38bdf8" stroke-width="1.5" />
+    <circle cx="425" cy="14" r="3.5" fill="#38bdf8" />
+    <circle cx="425" cy="40" r="3.5" fill="#a855f7" />
+    <circle cx="550" cy="27" r="4.5" fill="#e2e8f0" stroke="#a855f7" stroke-width="1.5" />
+    <circle cx="690" cy="14" r="3.5" fill="#38bdf8" />
+    <circle cx="690" cy="40" r="3.5" fill="#a855f7" />
+    <circle cx="810" cy="27" r="4" fill="#a855f7" />
+  </g>
+</svg>
