@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="./assets/desk.svg" alt="Lo-Fi Data Lab" width="100%" />
-</p>
+
 <p align="center">
   <img src="./assets/desk.svg" alt="Lo-Fi Data Lab" width="100%" />
 </p>
