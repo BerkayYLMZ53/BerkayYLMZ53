@@ -1,0 +1,100 @@
+<svg width="850" height="110" viewBox="0 0 850 110" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .mario-run {
+        animation: runAcross 7s linear infinite;
+      }
+      .mario-jump {
+        animation: jumpArc 7s ease-in-out infinite;
+      }
+      .coin-pop {
+        animation: coinPop 7s ease-out infinite;
+      }
+      .q-bump {
+        animation: qBump 7s ease-out infinite;
+      }
+      @keyframes runAcross {
+        0% { transform: translateX(-40px); }
+        100% { transform: translateX(880px); }
+      }
+      @keyframes jumpArc {
+        0%, 28% { transform: translateY(0px); }
+        35% { transform: translateY(-30px); }
+        42%, 74% { transform: translateY(0px); }
+        81% { transform: translateY(-38px); }
+        88%, 100% { transform: translateY(0px); }
+      }
+      @keyframes coinPop {
+        0%, 33% { transform: translateY(0px); opacity: 0; }
+        35% { opacity: 1; }
+        43% { transform: translateY(-24px); opacity: 1; }
+        48%, 100% { transform: translateY(-28px); opacity: 0; }
+      }
+      @keyframes qBump {
+        0%, 33% { transform: translateY(0px); }
+        36% { transform: translateY(-6px); }
+        40%, 100% { transform: translateY(0px); }
+      }
+    </style>
+  </defs>
+
+  
+  <rect width="850" height="110" rx="8" fill="#0d1117" />
+
+  
+  <rect x="65" y="18" width="2" height="2" fill="#475569" />
+  <rect x="190" y="28" width="2" height="2" fill="#64748b" />
+  <rect x="440" y="15" width="2" height="2" fill="#475569" />
+  <rect x="610" y="24" width="2" height="2" fill="#64748b" />
+  <rect x="780" y="18" width="2" height="2" fill="#475569" />
+
+  
+  <g class="coin-pop" opacity="0">
+    <rect x="294" y="26" width="8" height="12" rx="3" fill="#facc15" />
+    <rect x="297" y="28" width="2" height="8" fill="#fef08a" />
+  </g>
+
+  
+  <rect x="266" y="34" width="20" height="20" fill="#b45309" stroke="#78350f" stroke-width="1.5" />
+  <line x1="266" y1="44" x2="286" y2="44" stroke="#78350f" stroke-width="1.5" />
+
+  <g class="q-bump">
+    <rect x="288" y="34" width="20" height="20" fill="#eab308" stroke="#a16207" stroke-width="1.5" />
+    <text x="298" y="49" text-anchor="middle" font-size="13" font-family="monospace" font-weight="bold" fill="#713f12">?</text>
+  </g>
+
+  <rect x="310" y="34" width="20" height="20" fill="#b45309" stroke="#78350f" stroke-width="1.5" />
+  <line x1="310" y1="44" x2="330" y2="44" stroke="#78350f" stroke-width="1.5" />
+
+  
+  <rect x="698" y="60" width="34" height="10" rx="1" fill="#22c55e" stroke="#15803d" stroke-width="1.5" />
+  <rect x="702" y="70" width="26" height="22" fill="#16a34a" stroke="#15803d" stroke-width="1.5" />
+  <rect x="704" y="62" width="5" height="6" fill="#86efac" opacity="0.6" />
+  <rect x="706" y="71" width="4" height="20" fill="#86efac" opacity="0.45" />
+
+  
+  <rect x="0" y="92" width="850" height="18" fill="#9a3412" />
+  <line x1="0" y1="92" x2="850" y2="92" stroke="#ea580c" stroke-width="2" />
+  <line x1="0" y1="101" x2="850" y2="101" stroke="#431407" stroke-width="1.5" />
+
+  
+  <g class="mario-run">
+    <g class="mario-jump">
+      
+      <rect x="4" y="66" width="12" height="4" fill="#ef4444" />
+      <rect x="2" y="69" width="16" height="3" fill="#ef4444" />
+      
+      <rect x="4" y="72" width="11" height="6" fill="#fdba74" />
+      <rect x="11" y="73" width="2" height="2" fill="#0f172a" />
+      <rect x="10" y="76" width="6" height="2" fill="#451a03" />
+      
+      <rect x="3" y="78" width="13" height="6" fill="#ef4444" />
+      <rect x="5" y="78" width="9" height="9" fill="#2563eb" />
+      <rect x="6" y="80" width="2" height="2" fill="#facc15" />
+      <rect x="11" y="80" width="2" height="2" fill="#facc15" />
+      
+      <rect x="3" y="87" width="5" height="5" fill="#78350f" />
+      <rect x="11" y="87" width="6" height="5" fill="#78350f" />
+    </g>
+  </g>
+</svg>
