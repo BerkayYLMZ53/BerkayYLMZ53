@@ -14,7 +14,7 @@
   <!-- Sol: Özet İstatistikler -->
   <text x="30" y="34" font-family="monospace" font-size="13" font-weight="bold" fill="#38bdf8">OVERVIEW</text>
   <text x="30" y="64" font-family="monospace" font-size="12" fill="#94a3b8">Yearly Contributions:</text>
-  <text x="220" y="64" font-family="monospace" font-size="13" font-weight="bold" fill="#e2e8f0">159</text>
+  <text x="220" y="64" font-family="monospace" font-size="13" font-weight="bold" fill="#e2e8f0">181</text>
   <text x="30" y="88" font-family="monospace" font-size="12" fill="#94a3b8">Public Repositories:</text>
   <text x="220" y="88" font-family="monospace" font-size="13" font-weight="bold" fill="#e2e8f0">33</text>
   <text x="30" y="112" font-family="monospace" font-size="12" fill="#94a3b8">Total Stars Earned:</text>
@@ -23,7 +23,7 @@
   <!-- Sağ: En Çok Kullanılan Diller -->
   <text x="340" y="34" font-family="monospace" font-size="13" font-weight="bold" fill="#a855f7">TOP LANGUAGES</text>
   <g clip-path="url(#barClip)">
-    <rect x="340.0" y="52" width="431.5" height="10" fill="#DA5B0B"/><rect x="771.5" y="52" width="22.6" height="10" fill="#3178c6"/><rect x="794.1" y="52" width="5.7" height="10" fill="#f1e05a"/><rect x="799.8" y="52" width="5.6" height="10" fill="#e34c26"/><rect x="805.5" y="52" width="4.5" height="10" fill="#3572A5"/>
+    <rect x="340.0" y="52" width="431.4" height="10" fill="#DA5B0B"/><rect x="771.4" y="52" width="22.6" height="10" fill="#3178c6"/><rect x="794.0" y="52" width="5.7" height="10" fill="#f1e05a"/><rect x="799.7" y="52" width="5.6" height="10" fill="#e34c26"/><rect x="805.3" y="52" width="4.7" height="10" fill="#3572A5"/>
   </g>
   <circle cx="345" cy="80" r="4" fill="#DA5B0B"/><text x="355" y="84" font-family="monospace" font-size="11" fill="#cbd5e1">Jupyter Notebook 91.8%</text><circle cx="505" cy="80" r="4" fill="#3178c6"/><text x="515" y="84" font-family="monospace" font-size="11" fill="#cbd5e1">TypeScript 4.8%</text><circle cx="665" cy="80" r="4" fill="#f1e05a"/><text x="675" y="84" font-family="monospace" font-size="11" fill="#cbd5e1">JavaScript 1.2%</text><circle cx="345" cy="100" r="4" fill="#e34c26"/><text x="355" y="104" font-family="monospace" font-size="11" fill="#cbd5e1">HTML 1.2%</text><circle cx="505" cy="100" r="4" fill="#3572A5"/><text x="515" y="104" font-family="monospace" font-size="11" fill="#cbd5e1">Python 1.0%</text>
 
@@ -35,7 +35,7 @@
   <text x="810" y="146" text-anchor="end" font-family="monospace" font-size="10.5" fill="#64748b">Auto-generated via GitHub Actions</text>
 
   <line x1="40" y1="215" x2="810" y2="215" stroke="#1e293b" stroke-width="1"/>
-  <polygon points="40,215 40.0,215.0 66.6,215.0 93.1,215.0 119.7,215.0 146.2,175.0 172.8,155.0 199.3,215.0 225.9,215.0 252.4,215.0 279.0,215.0 305.5,215.0 332.1,215.0 358.6,215.0 385.2,215.0 411.7,215.0 438.3,215.0 464.8,195.0 491.4,215.0 517.9,215.0 544.5,215.0 571.0,215.0 597.6,215.0 624.1,215.0 650.7,215.0 677.2,215.0 703.8,215.0 730.3,215.0 756.9,215.0 783.4,215.0 810.0,195.0 810,215" fill="url(#areaGrad)"/>
-  <polyline points="40.0,215.0 66.6,215.0 93.1,215.0 119.7,215.0 146.2,175.0 172.8,155.0 199.3,215.0 225.9,215.0 252.4,215.0 279.0,215.0 305.5,215.0 332.1,215.0 358.6,215.0 385.2,215.0 411.7,215.0 438.3,215.0 464.8,195.0 491.4,215.0 517.9,215.0 544.5,215.0 571.0,215.0 597.6,215.0 624.1,215.0 650.7,215.0 677.2,215.0 703.8,215.0 730.3,215.0 756.9,215.0 783.4,215.0 810.0,195.0" fill="none" stroke="#38bdf8" stroke-width="2.2" stroke-linejoin="round"/>
-  <circle cx="146.2" cy="175.0" r="3" fill="#ffffff" stroke="#38bdf8" stroke-width="1.5"/><circle cx="172.8" cy="155.0" r="3" fill="#ffffff" stroke="#38bdf8" stroke-width="1.5"/><circle cx="464.8" cy="195.0" r="3" fill="#ffffff" stroke="#38bdf8" stroke-width="1.5"/><circle cx="810.0" cy="195.0" r="3" fill="#ffffff" stroke="#38bdf8" stroke-width="1.5"/>
+  <polygon points="40,215 40.0,215.0 66.6,215.0 93.1,215.0 119.7,209.5 146.2,206.8 172.8,215.0 199.3,215.0 225.9,215.0 252.4,215.0 279.0,215.0 305.5,215.0 332.1,215.0 358.6,215.0 385.2,215.0 411.7,215.0 438.3,212.3 464.8,215.0 491.4,215.0 517.9,215.0 544.5,215.0 571.0,215.0 597.6,215.0 624.1,215.0 650.7,215.0 677.2,215.0 703.8,215.0 730.3,215.0 756.9,215.0 783.4,212.3 810.0,155.0 810,215" fill="url(#areaGrad)"/>
+  <polyline points="40.0,215.0 66.6,215.0 93.1,215.0 119.7,209.5 146.2,206.8 172.8,215.0 199.3,215.0 225.9,215.0 252.4,215.0 279.0,215.0 305.5,215.0 332.1,215.0 358.6,215.0 385.2,215.0 411.7,215.0 438.3,212.3 464.8,215.0 491.4,215.0 517.9,215.0 544.5,215.0 571.0,215.0 597.6,215.0 624.1,215.0 650.7,215.0 677.2,215.0 703.8,215.0 730.3,215.0 756.9,215.0 783.4,212.3 810.0,155.0" fill="none" stroke="#38bdf8" stroke-width="2.2" stroke-linejoin="round"/>
+  <circle cx="119.7" cy="209.5" r="3" fill="#ffffff" stroke="#38bdf8" stroke-width="1.5"/><circle cx="146.2" cy="206.8" r="3" fill="#ffffff" stroke="#38bdf8" stroke-width="1.5"/><circle cx="438.3" cy="212.3" r="3" fill="#ffffff" stroke="#38bdf8" stroke-width="1.5"/><circle cx="783.4" cy="212.3" r="3" fill="#ffffff" stroke="#38bdf8" stroke-width="1.5"/><circle cx="810.0" cy="155.0" r="3" fill="#ffffff" stroke="#38bdf8" stroke-width="1.5"/>
 </svg>
