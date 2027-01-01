@@ -89,7 +89,7 @@
     <rect x="36" y="106" width="210" height="5" fill="#272c47"/>
   </g>
   <rect x="40" y="157" width="202" height="18" rx="3" fill="#0f172a" opacity="0.76"/>
-  <text x="48" y="169" font-size="9.2" fill="#e2e8f0" font-family="monospace">DUZCE · 1°C · NIGHT · 00:55</text>
+  <text x="48" y="169" font-size="9.2" fill="#e2e8f0" font-family="monospace">DUZCE · 0°C · NIGHT · 05:28</text>
 
   <!-- Üst Raf (Dil Kitapları + Retro CD Kutuları + Die-Cast Araba + Bitki) -->
   <rect x="285" y="72" width="310" height="8" rx="2" fill="#334155"/>
@@ -188,7 +188,7 @@
   <line x1="575" y1="206" x2="722" y2="206" stroke="#1e293b" stroke-width="1"/>
   <polyline class="curve" points="575,204 599,192 624,183 648,175 672,169 697,165 721,162" fill="none" stroke="#22c55e" stroke-width="2.2"/>
   <polyline class="curve" points="575,168 599,179 624,188 648,195 672,200 697,203 721,205" fill="none" stroke="#f43f5e" stroke-width="2"/>
-  <text x="574" y="229" font-size="9.2" fill="#cbd5e1" font-family="monospace">REPOS: 33  STARS: 3</text>
+  <text x="574" y="229" font-size="9.2" fill="#cbd5e1" font-family="monospace">REPOS: 33  STARS: 4</text>
   <text x="574" y="245" font-size="9.2" fill="#94a3b8" font-family="monospace">FOLLOWERS: 0</text>
 
   <!-- RGB Fanlı Bilgisayar Kasası -->
